@@ -20,19 +20,13 @@
 **Languages:** Java, Python, C, C++, TypeScript, JavaScript, PHP, SQL, Kotlin, HTML/CSS  
 **Web & Mobile:** Node.js, Flask, SocketIO, Android, MongoDB  
 **Embedded & IoT:** Embedded C, Arduino, ESP32, RFID, PCB Design, Verilog/VHDL  
-**Tools & Cloud:** GitHub, Linux, Figma, Azure, AWS (EC2), Power Platform, Qlik
+**Tools & Cloud:** GitHub, Linux, Figma, Azure, AWS (EC2), Qlik
 
 ### 💼 Internships, Kristu Jayanti Software Development Centre
 
 - **UI/UX Designer & IoT Developer** (May–Jun 2026): RFID-based Mess Management System on ESP32, with screens designed in Figma
 - **Project Intern, RFID System** (Aug–Nov 2024): Embedded C firmware, hardware and PCB design, and a Flask backend
-- **Attendance Management System** (Jun–Jul 2024): Arduino system with RFID, fingerprint and keypad input
-
-### 📌 Projects
-
-- **Fire Station Management System** (TypeScript, Python): incidents, duty schedules and equipment inventory
-- **IoT Bus Management System:** passenger counting, RFID ticketing and an admin dashboard
-- **Smart Safety Helmet:** alcohol detection for riders, 2nd Prize at PLUTONIA 2024
+- **Attendance Management System** (Jun–Jul 2024): Arduino system with RFID
 
 ### 📜 Certifications
 
